@@ -98,7 +98,7 @@
 ## Источники
 
 1. [КоАП РФ, статья 12.8](https://www.consultant.ru/document/cons_doc_LAW_34661/).
-2. [Perinatol WHO: World Anti-Doping Agency — CBD removed from prohibited list 2018](https://www.wada-ama.org/).
+2. [WADA (World Anti-Doping Agency): CBD исключён из запрещённого списка с 2018 года](https://www.wada-ama.org/).
 3. [Iffland & Grotenhermen, Cannabis Cannabinoid Res 2017 — safety of CBD review](https://pubmed.ncbi.nlm.nih.gov/28861514/).
 4. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 5. [Motherplant 3000 мг, 30 мл](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).

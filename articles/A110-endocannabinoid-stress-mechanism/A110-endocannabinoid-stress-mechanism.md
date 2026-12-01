@@ -34,6 +34,8 @@
 
 <!-- PRODUCT_CARDS: Motherplant MP-IS-10 и CannaStyle CS-IS-CA-100. Карточки встраиваются CMS. -->
 
+Беременным и кормящим CBD не применяется.
+
 **Для прикладных статей:**
 - [Эндоканнабиноидная система: главный регулятор баланса](https://thecbd.ru/blog/kbd-dlya-cheloveka/endokannabinoidnaya-sistema/) — общий обзор ЭКС
 - [Хронический стресс: короткое руководство](https://thecbd.ru/blog/kbd-dlya-cheloveka/khronicheskiy-stress/) — что делать
