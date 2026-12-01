@@ -76,7 +76,7 @@
 - Снимает фоновое напряжение, из которого растут атаки;
 - Помогает нормализовать сон — недосып частый триггер;
 - Не вызывает привыкания, в отличие от бензодиазепинов;
-- Natural и без ТГК — не влияет на реакции.
+- Натурально и без ТГК — не влияет на реакции.
 
 В нашем каталоге — **[Motherplant 10%](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/)** и **[CannaStyle](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/)**. Стартовая доза — 10–15 мг CBD вечером, курс 3–4 недели. Расчёт — на [калькуляторе CBD](https://thecbd.ru/calculator/).
 

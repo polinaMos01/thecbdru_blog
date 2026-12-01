@@ -39,7 +39,7 @@ CBD-масло — удобная ежедневная натуральная о
 - Снимает фоновое напряжение, не отключая;
 - Помогает нормализовать сон;
 - Не вызывает привыкания;
-- Natural, без ТГК;
+- Натурально, без ТГК;
 - Совместимо с работой, вождением.
 
 В нашем каталоге — **[Motherplant 10%](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/)** и **[CannaStyle](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/)**. Стартовая доза — 10–15 мг CBD вечером, курс 2–4 недели. Расчёт — на [калькуляторе CBD](https://thecbd.ru/calculator/).
