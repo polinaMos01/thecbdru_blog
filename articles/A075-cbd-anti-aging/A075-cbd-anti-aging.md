@@ -89,7 +89,7 @@ CBD не продлевает жизнь прямо и не делает «мо�
 1. [Bergamaschi et al., 2011 — CBD and anxiety](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 2. [Shannon et al., 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 3. [López-Otín C et al., Cell 2013 — hallmarks of aging](https://pubmed.ncbi.nlm.nih.gov/23746838/).
-4. [Franceschi C et al., Nat Rev Endocrinol 2018 — inflammaging](https://pubmed.ncbi.nlm.nih.gov/30065258/).
+4. Franceschi C et al., Nat Rev Endocrinol 2018 — inflammaging (PubMed-ссылка к уточнению).
 5. [Калькулятор CBD](https://thecbd.ru/calculator/).
 6. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 7. [CannaStyle](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

@@ -93,7 +93,7 @@
 
 1. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 2. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
-3. [Barlow DH — panic disorder cognitive-behavioral treatment](https://pubmed.ncbi.nlm.nih.gov/11001820/).
+3. Barlow DH — panic disorder cognitive-behavioral treatment (PubMed-ссылка к уточнению).
 4. [NICE: Panic disorder guidelines](https://www.nice.org.uk/guidance/cg113).
 5. [Bergamaschi et al., Neuropsychopharmacology 2011 — CBD and anxiety](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 6. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).

@@ -110,7 +110,7 @@ CBD-масло хорошо подходит как ежедневная под�
 
 1. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 2. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
-3. [Selye H., Nature 1936 — a syndrome produced by diverse nocuous agents](https://pubmed.ncbi.nlm.nih.gov/10474509/).
+3. [Selye H., Nature 1936 — a syndrome produced by diverse nocuous agents](https://pubmed.ncbi.nlm.nih.gov/9722327/).
 4. [McEwen BS, Horm Behav 2003 — allostatic load](https://pubmed.ncbi.nlm.nih.gov/12614627/).
 5. [World Health Organization: burn-out as occupational phenomenon](https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases).
 6. [Bergamaschi et al., Neuropsychopharmacology 2011 — CBD and anxiety](https://pubmed.ncbi.nlm.nih.gov/21307846/).

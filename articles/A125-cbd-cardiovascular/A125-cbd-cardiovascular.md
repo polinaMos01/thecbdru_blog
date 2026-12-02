@@ -146,7 +146,7 @@ CBD-масло не является кардиологическим препа
 ## Источники
 
 1. [Jadoon KA et al., JCI Insight 2017 — CBD reduces blood pressure in healthy volunteers](https://pubmed.ncbi.nlm.nih.gov/28614793/).
-2. [Stanley CP et al., Br J Clin Pharmacol 2013 — CBD and cardiovascular system](https://pubmed.ncbi.nlm.nih.gov/22320757/).
+2. [Stanley CP et al., Br J Clin Pharmacol 2013 — CBD and cardiovascular system](https://pubmed.ncbi.nlm.nih.gov/22670794/).
 3. [Bergamaschi et al., 2011 — CBD and anxiety](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 4. [Shannon et al., 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 5. [Калькулятор CBD](https://thecbd.ru/calculator/).

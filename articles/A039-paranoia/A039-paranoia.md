@@ -76,7 +76,7 @@
 
 1. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 2. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
-3. [Freeman D et al. — paranoia and cognitive behavioural therapy](https://pubmed.ncbi.nlm.nih.gov/22465281/).
+3. [Garety P et al., 2021 — recent advances in cognitive-behavioural therapy for persecutory delusions](https://pubmed.ncbi.nlm.nih.gov/34398537/).
 4. [МКБ-11: Schizophrenia and other primary psychotic disorders](https://icd.who.int/).
 5. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 6. [Motherplant 3000 мг, 30 мл](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).

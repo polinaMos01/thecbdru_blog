@@ -94,7 +94,7 @@ Full spectrum — все каннабиноиды, включая следы Т�
 
 1. [Iffland & Grotenhermen, Cannabis Cannabinoid Res 2017 — safety of CBD review](https://pubmed.ncbi.nlm.nih.gov/28861514/).
 2. [FDA Warning Letters on CBD products](https://www.fda.gov/).
-3. [Pavlovic R et al. — quality analysis of commercial CBD products](https://pubmed.ncbi.nlm.nih.gov/29996522/).
+3. [Pavlovic R et al. — quality analysis of commercial CBD products](https://pubmed.ncbi.nlm.nih.gov/29783790/).
 4. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 5. [Motherplant 3000 мг, 30 мл](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 6. [CannaStyle: 100 капсул по 10 мг](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

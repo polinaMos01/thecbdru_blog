@@ -68,7 +68,7 @@ CBD — одно из самых быстрорастущих направлен
 4. [Shannon et al., 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 5. [WHO 2017 — CBD safety report](https://www.who.int/publications/i/item/WHO-MVP-EMP-2018-02).
 6. [McGuire et al., 2018 — CBD in schizophrenia](https://pubmed.ncbi.nlm.nih.gov/29241357/).
-7. [Morgan et al., 2013 — CBD and cigarette consumption](https://pubmed.ncbi.nlm.nih.gov/23685330/).
+7. [Morgan et al., 2013 — CBD and cigarette consumption](https://pubmed.ncbi.nlm.nih.gov/23307069/).
 8. [Hurd YL et al., 2019 — CBD and heroin craving](https://pubmed.ncbi.nlm.nih.gov/31109198/).
 9. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 10. [CannaStyle](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

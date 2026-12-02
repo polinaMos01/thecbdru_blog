@@ -84,7 +84,7 @@
 ## Источники
 
 1. [Gamble et al., Front Vet Sci 2018 — CBD pharmacokinetics in dogs](https://pubmed.ncbi.nlm.nih.gov/30083539/).
-2. [Kulpa et al., J Feline Med Surg 2021 — safety and efficacy of CBD in cats](https://pubmed.ncbi.nlm.nih.gov/33522363/).
+2. [Kulpa et al., J Feline Med Surg 2021 — safety and efficacy of CBD in cats](https://pubmed.ncbi.nlm.nih.gov/33769105/).
 3. [AVMA/FDA data on CBD interactions through CYP450 in animals](https://www.fda.gov/).
 4. [AAFP: Feline senior care guidelines](https://catvets.com/).
 5. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).

@@ -97,7 +97,7 @@ Q10 хорошо переносится. Возможные побочные э�
 ## Источники
 
 1. [Mortensen SA et al., Q-SYMBIO trial 2014 — CoQ10 in chronic heart failure](https://pubmed.ncbi.nlm.nih.gov/25282031/).
-2. [Hernández-Camacho JD et al., Front Physiol 2018 — CoQ10 supplementation in aging](https://pubmed.ncbi.nlm.nih.gov/29755363/).
+2. [Hernández-Camacho JD et al., Front Physiol 2018 — CoQ10 supplementation in aging](https://pubmed.ncbi.nlm.nih.gov/29459830/).
 3. [Banach M et al., Mayo Clin Proc 2015 — CoQ10 for statin-associated muscle symptoms](https://pubmed.ncbi.nlm.nih.gov/25841251/).
 4. [Shannon et al., 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 5. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).

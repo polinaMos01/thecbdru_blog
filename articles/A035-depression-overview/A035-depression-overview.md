@@ -92,7 +92,7 @@ CBD-масло — удобная ежедневная опора для сна 
 1. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
 2. [WHO: Depressive disorder (depression)](https://www.who.int/news-room/fact-sheets/detail/depression).
 3. [NICE: Depression in adults treatment and management](https://www.nice.org.uk/guidance/ng222).
-4. [Cuijpers et al., World Psychiatry 2020 — psychological treatments for depression](https://pubmed.ncbi.nlm.nih.gov/32931101/).
+4. [Cipriani A et al., Lancet 2018 — comparative efficacy of 21 antidepressants](https://pubmed.ncbi.nlm.nih.gov/29477251/).
 5. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 6. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 7. [Motherplant 3000 мг, 30 мл](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).

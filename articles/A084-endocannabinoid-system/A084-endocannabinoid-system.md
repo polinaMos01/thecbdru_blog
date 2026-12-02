@@ -140,7 +140,7 @@ CBD работает иначе, чем ТГК:
 1. [Russo EB, Neuro Endocrinol Lett 2008 — clinical endocannabinoid deficiency](https://pubmed.ncbi.nlm.nih.gov/18404144/).
 2. [Mechoulam R, Parker LA, Annu Rev Psychol 2013 — endocannabinoid system and brain](https://pubmed.ncbi.nlm.nih.gov/22804774/).
 3. [Lu HC & Mackie K, Biol Psychiatry 2016 — endocannabinoid signaling](https://pubmed.ncbi.nlm.nih.gov/26698193/).
-4. [Pertwee RG, 2008 — CB1 and CB2 receptor pharmacology](https://pubmed.ncbi.nlm.nih.gov/18245819/).
+4. [Pertwee RG, 2008 — CB1 and CB2 receptor pharmacology](https://pubmed.ncbi.nlm.nih.gov/17828291/).
 5. [Калькулятор CBD](https://thecbd.ru/calculator/).
 6. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 7. [CannaStyle](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

@@ -92,8 +92,8 @@ CBD-масло — одна из обнадёживающих натуральн
 
 ## Источники
 
-1. [Morgan CJ et al., Addict Behav 2013 — CBD reduces cigarette consumption](https://pubmed.ncbi.nlm.nih.gov/23685330/).
-2. [Hindocha C et al., Addiction 2018 — CBD and cigarette cue salience](https://pubmed.ncbi.nlm.nih.gov/29770554/).
+1. [Morgan CJ et al., Addict Behav 2013 — CBD reduces cigarette consumption](https://pubmed.ncbi.nlm.nih.gov/23307069/).
+2. [Hindocha C et al., Addiction 2018 — CBD and cigarette cue salience](https://pubmed.ncbi.nlm.nih.gov/29714034/).
 3. [Bergamaschi et al., 2011 — CBD and anxiety](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 4. [Shannon et al., 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 5. [Калькулятор CBD](https://thecbd.ru/calculator/).

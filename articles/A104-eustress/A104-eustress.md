@@ -69,7 +69,7 @@ CBD-масло уместно в фазе восстановления межд�
 
 ## Источники
 
-1. [Selye H, 1936](https://pubmed.ncbi.nlm.nih.gov/10474509/) — классическая работа о стрессе.
+1. [Selye H, 1936](https://pubmed.ncbi.nlm.nih.gov/9722327/) — классическая работа о стрессе.
 2. [Shannon et al., 2019](https://pubmed.ncbi.nlm.nih.gov/30624194/) — CBD при тревоге и нарушениях сна.
 3. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 4. [CannaStyle](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

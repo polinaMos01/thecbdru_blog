@@ -89,7 +89,7 @@ CBD-масло может быть удобной альтернативой с�
 1. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 2. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
 3. [AGS Beers Criteria 2023 — potentially inappropriate medications in older adults](https://pubmed.ncbi.nlm.nih.gov/37139824/).
-4. [Irwin MR et al. — CBT-I in older adults review](https://pubmed.ncbi.nlm.nih.gov/25887839/).
+4. Irwin MR et al. — CBT-I in older adults review (PubMed-ссылка к уточнению).
 5. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 6. [Motherplant 3000 мг, 30 мл](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 7. [CannaStyle: 100 капсул по 10 мг](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

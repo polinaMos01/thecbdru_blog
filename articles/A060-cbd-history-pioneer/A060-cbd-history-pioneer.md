@@ -96,7 +96,7 @@ CBD — не модная новинка последних лет, а изуч�
 1. [Mechoulam R, Gaoni Y, J Am Chem Soc 1964 — isolation, structure and partial synthesis of an active constituent of hashish](https://pubs.acs.org/doi/10.1021/ja01062a046).
 2. [Bergamaschi et al., Neuropsychopharmacology 2011 — CBD and social anxiety](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 3. [Devinsky et al., NEJM 2017 — CBD for Dravet syndrome](https://pubmed.ncbi.nlm.nih.gov/28538134/).
-4. [Pertwee RG, Br J Pharmacol 2008 — diverse CB1 and CB2 receptor pharmacology](https://pubmed.ncbi.nlm.nih.gov/18245819/).
+4. [Pertwee RG, Br J Pharmacol 2008 — diverse CB1 and CB2 receptor pharmacology](https://pubmed.ncbi.nlm.nih.gov/17828291/).
 5. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 6. [Motherplant 3000 мг, 30 мл](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 7. [CannaStyle: 100 капсул по 10 мг](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

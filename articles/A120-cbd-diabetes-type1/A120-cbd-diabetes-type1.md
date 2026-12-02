@@ -149,7 +149,7 @@ CBD-масло при диабете 1 типа — не замена инсул
 
 ## Источники
 
-1. [Weiss L et al., Autoimmunity 2006 — CBD lowers incidence of diabetes in NOD mice](https://pubmed.ncbi.nlm.nih.gov/16627692/).
+1. [Weiss L et al., Autoimmunity 2006 — CBD lowers incidence of diabetes in NOD mice](https://pubmed.ncbi.nlm.nih.gov/16698671/).
 2. [Jadoon KA et al., Diabetes Care 2016 — CBD and THCV in type 2 diabetes](https://pubmed.ncbi.nlm.nih.gov/27573936/).
 3. [Shannon et al., 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 4. [ADA: Standards of medical care in diabetes](https://diabetesjournals.org/).

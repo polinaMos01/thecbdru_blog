@@ -113,9 +113,9 @@ CBD и алкоголь в разумных дозах технически со
 
 ## Источники
 
-1. [Consroe P et al., Pharmacol Biochem Behav 1979 — interactions of CBD and alcohol in humans](https://pubmed.ncbi.nlm.nih.gov/518970/).
+1. [Consroe P et al., Pharmacol Biochem Behav 1979 — interactions of CBD and alcohol in humans](https://pubmed.ncbi.nlm.nih.gov/120541/).
 2. [Shannon et al., 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
-3. [Turna J et al., Drug Alcohol Depend 2019 — CBD as treatment for alcohol use disorder](https://pubmed.ncbi.nlm.nih.gov/31125916/).
+3. [Turna J et al., Drug Alcohol Depend 2019 — CBD as treatment for alcohol use disorder](https://pubmed.ncbi.nlm.nih.gov/30698831/).
 4. [Калькулятор CBD](https://thecbd.ru/calculator/).
 5. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 6. [CannaStyle](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

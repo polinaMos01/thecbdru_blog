@@ -50,6 +50,6 @@
 
 ## Источники
 
-1. [Brown JD, Winterstein AG, 2019 — CBD drug-drug interactions](https://pubmed.ncbi.nlm.nih.gov/31412575/).
+1. [Brown JD, Winterstein AG, 2019 — CBD drug-drug interactions](https://pubmed.ncbi.nlm.nih.gov/31288397/).
 2. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 3. [CannaStyle](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

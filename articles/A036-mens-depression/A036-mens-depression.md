@@ -88,7 +88,7 @@
 
 1. [ВОЗ: suicide](https://www.who.int/news-room/fact-sheets/detail/suicide).
 2. [AVMA/FDA data on CBD interactions through CYP450](https://www.fda.gov/).
-3. [Addis & Mahalik, Am Psychol 2003 — men, masculinity, and help seeking](https://pubmed.ncbi.nlm.nih.gov/12971086/).
+3. [Addis & Mahalik, Am Psychol 2003 — men, masculinity, and help seeking](https://pubmed.ncbi.nlm.nih.gov/12674814/).
 4. [Bergamaschi et al., Neuropsychopharmacology 2011 — CBD and anxiety](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 5. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 6. [NICE: Depression in adults — guidelines](https://www.nice.org.uk/guidance/ng222).

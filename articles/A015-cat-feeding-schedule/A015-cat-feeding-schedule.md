@@ -86,7 +86,7 @@
 
 ## Источники
 
-1. [Kulpa et al., J Feline Med Surg 2021 — safety and efficacy of CBD in cats](https://pubmed.ncbi.nlm.nih.gov/33522363/).
+1. [Kulpa et al., J Feline Med Surg 2021 — safety and efficacy of CBD in cats](https://pubmed.ncbi.nlm.nih.gov/33769105/).
 2. [AAFP: Feline nutrition guidelines](https://catvets.com/).
 3. [AVMA/FDA data on CBD interactions through CYP450 in animals](https://www.fda.gov/).
 4. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).

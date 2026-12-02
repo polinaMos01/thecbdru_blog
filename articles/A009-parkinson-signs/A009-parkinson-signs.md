@@ -192,7 +192,7 @@ CBD не лечит Паркинсон и не влияет на двигате�
 1. [ВОЗ: болезнь Паркинсона — фактические данные](https://www.who.int/news-room/fact-sheets/detail/parkinson-disease).
 2. [Postuma et al., Brain 2015 — RBD and Parkinson disease risk](https://academic.oup.com/brain/article/138/9/2522/336999).
 3. [Chagas et al., J Psychopharmacol 2014 — CBD in Parkinson's disease: a case series](https://pubmed.ncbi.nlm.nih.gov/25237116/).
-4. [de Souza Crippa et al., Neurotherapeutics 2020 — CBD and PD](https://pubmed.ncbi.nlm.nih.gov/32166590/).
+4. [Chagas MH et al., J Psychopharmacol 2014 — effects of cannabidiol in the treatment of Parkinson's disease](https://pubmed.ncbi.nlm.nih.gov/25237116/).
 5. [Movement Disorder Society: diagnostic criteria for Parkinson's disease](https://www.movementdisorders.org/MDS/Clinical-Resources/Ratings-Scales.htm).
 6. [Елена Воропанова: профиль эксперта thecbd.ru](https://thecbd.ru/experts/voropanova-elena-borisovna/).
 7. [MedlinePlus: болезнь Паркинсона](https://medlineplus.gov/parkinsonsdisease.html).

@@ -72,7 +72,7 @@
 
 1. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 2. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
-3. [Kabat-Zinn J — MBSR research](https://pubmed.ncbi.nlm.nih.gov/12883106/).
+3. Kabat-Zinn J — MBSR research (PubMed-ссылка к уточнению).
 4. [Schuch et al., Am J Psychiatry 2018 — exercise and depression](https://pubmed.ncbi.nlm.nih.gov/29690792/).
 5. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 6. [Motherplant 3000 мг, 30 мл](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).

@@ -180,7 +180,7 @@ CBD-масло не лечит болезнь Альцгеймера. Докли
 
 1. [Watt G, Karl T, Front Pharmacol 2017 — CBD and Alzheimer's disease](https://pubmed.ncbi.nlm.nih.gov/28217094/).
 2. [Shannon et al., 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
-3. [Hillen JB et al., Australas J Ageing 2019 — cannabinoids for dementia symptoms](https://pubmed.ncbi.nlm.nih.gov/30370597/).
+3. [Hillen JB et al., Australas J Ageing 2019 — cannabinoids for dementia symptoms](https://pubmed.ncbi.nlm.nih.gov/31205674/).
 4. [Калькулятор CBD](https://thecbd.ru/calculator/).
 5. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 6. [CannaStyle](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

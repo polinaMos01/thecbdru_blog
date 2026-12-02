@@ -90,7 +90,7 @@ CBD-масло при мигрени — не купирование прист�
 
 ## Источники
 
-1. [Baron EP, Headache 2018 — medicinal properties of cannabinoids and migraine](https://pubmed.ncbi.nlm.nih.gov/29741274/).
+1. [Baron EP, Headache 2018 — medicinal properties of cannabinoids and migraine](https://pubmed.ncbi.nlm.nih.gov/30152161/).
 2. [Shannon et al., 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 3. [Russo EB, Neuro Endocrinol Lett 2008 — clinical endocannabinoid deficiency](https://pubmed.ncbi.nlm.nih.gov/18404144/).
 4. [Калькулятор CBD](https://thecbd.ru/calculator/).

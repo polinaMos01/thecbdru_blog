@@ -99,6 +99,6 @@
 
 1. [AVMA/FDA data on CBD interactions through CYP450 in animals](https://www.fda.gov/).
 2. [Gamble et al., Front Vet Sci 2018 — pharmacokinetics, safety and clinical efficacy of CBD in osteoarthritis dogs](https://pubmed.ncbi.nlm.nih.gov/30083539/).
-3. [McGrath et al., JAVMA 2019 — randomized clinical trial of CBD on seizures in dogs](https://pubmed.ncbi.nlm.nih.gov/31161977/).
+3. [Rozental AJ et al., J Vet Intern Med 2023 — efficacy and safety of CBD as adjunct for drug-resistant idiopathic epilepsy in dogs](https://pubmed.ncbi.nlm.nih.gov/37889215/).
 4. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 5. [Каталог CBD для животных на thecbd.ru](https://thecbd.ru/catalog/cbd-dlya-zhivotnykh/).

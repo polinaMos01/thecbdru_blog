@@ -100,7 +100,7 @@
 
 1. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
 2. [Keller et al., NEJM 2000 — CBASP for chronic depression](https://pubmed.ncbi.nlm.nih.gov/10816183/).
-3. [Cuijpers et al., World Psychiatry 2020 — psychological treatments for depression](https://pubmed.ncbi.nlm.nih.gov/32931101/).
+3. [Cipriani A et al., Lancet 2018 — comparative efficacy of 21 antidepressants](https://pubmed.ncbi.nlm.nih.gov/29477251/).
 4. [NICE: Depression in adults guidelines](https://www.nice.org.uk/guidance/ng222).
 5. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 6. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).

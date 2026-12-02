@@ -184,9 +184,9 @@ CBD-масло не лечит зависимости, но может быть 
 
 ## Источники
 
-1. [Turna J et al., Drug Alcohol Depend 2019 — CBD as treatment for alcohol use disorder](https://pubmed.ncbi.nlm.nih.gov/31125916/).
+1. [Turna J et al., Drug Alcohol Depend 2019 — CBD as treatment for alcohol use disorder](https://pubmed.ncbi.nlm.nih.gov/30698831/).
 2. [Hurd YL et al., Am J Psychiatry 2019 — CBD for heroin craving](https://pubmed.ncbi.nlm.nih.gov/31109198/).
-3. [Morgan CJ et al., Addict Behav 2013 — CBD reduces cigarette consumption](https://pubmed.ncbi.nlm.nih.gov/23685330/).
+3. [Morgan CJ et al., Addict Behav 2013 — CBD reduces cigarette consumption](https://pubmed.ncbi.nlm.nih.gov/23307069/).
 4. [Shannon et al., 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 5. [Bergamaschi et al., 2011 — CBD and anxiety](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 6. [Калькулятор CBD](https://thecbd.ru/calculator/).

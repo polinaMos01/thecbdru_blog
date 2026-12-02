@@ -82,7 +82,7 @@
 
 ## Источники
 
-1. [Pavlovic R et al. — quality of commercial CBD products](https://pubmed.ncbi.nlm.nih.gov/29996522/).
+1. [Pavlovic R et al. — quality of commercial CBD products](https://pubmed.ncbi.nlm.nih.gov/29783790/).
 2. [Bonn-Miller MO et al., JAMA 2017 — labeling accuracy of CBD products](https://pubmed.ncbi.nlm.nih.gov/29107356/).
 3. [Iffland & Grotenhermen, Cannabis Cannabinoid Res 2017 — safety review](https://pubmed.ncbi.nlm.nih.gov/28861514/).
 4. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).

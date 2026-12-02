@@ -79,7 +79,7 @@ Motherplant 2% для животных — специальная ветерин
 ## Источники
 
 1. [Gamble et al., Front Vet Sci 2018 — pharmacokinetics and safety of CBD in dogs](https://pubmed.ncbi.nlm.nih.gov/30083539/).
-2. [Morris et al., Front Vet Sci 2020 — CBD for stress in dogs](https://pubmed.ncbi.nlm.nih.gov/33240951/).
+2. [Morris et al., Front Vet Sci 2020 — CBD for stress in dogs](https://pubmed.ncbi.nlm.nih.gov/33195551/).
 3. [AVMA/FDA data on CBD interactions through CYP450 in animals](https://www.fda.gov/).
 4. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 5. [Каталог CBD для животных на thecbd.ru](https://thecbd.ru/catalog/cbd-dlya-zhivotnykh/).

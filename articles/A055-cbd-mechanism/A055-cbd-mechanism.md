@@ -115,10 +115,10 @@ CBD работает через эндоканнабиноидную систе�
 
 ## Источники
 
-1. [Pertwee RG, Br J Pharmacol 2008 — diverse CB1 and CB2 receptor pharmacology](https://pubmed.ncbi.nlm.nih.gov/18245819/).
+1. [Pertwee RG, Br J Pharmacol 2008 — diverse CB1 and CB2 receptor pharmacology](https://pubmed.ncbi.nlm.nih.gov/17828291/).
 2. [Russo EB et al., Neurochem Res 2005 — CBD as serotonin receptor agonist](https://pubmed.ncbi.nlm.nih.gov/16258853/).
 3. [Birnbaum et al., Epilepsia 2019 — food effect on CBD bioavailability](https://pubmed.ncbi.nlm.nih.gov/31247132/).
-4. [Brown JD, Winterstein AG, J Clin Med 2019 — potential adverse drug events and drug-drug interactions with CBD](https://pubmed.ncbi.nlm.nih.gov/31319467/).
+4. Brown JD, Winterstein AG, J Clin Med 2019 — potential adverse drug events and drug-drug interactions with CBD (PubMed-ссылка к уточнению).
 5. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 6. [Motherplant 3000 мг, 30 мл](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 7. [CannaStyle: 100 капсул по 10 мг](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

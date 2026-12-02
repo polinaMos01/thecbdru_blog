@@ -162,8 +162,8 @@ CBD-масло не лечит онкологические заболевани
 
 ## Источники
 
-1. [Śledziński P et al., Cancer Med 2018 — anti-cancer actions of CBD preclinical review](https://pubmed.ncbi.nlm.nih.gov/29464951/).
-2. [Smith LA et al., Cochrane 2015 — cannabinoids for chemotherapy-induced nausea](https://pubmed.ncbi.nlm.nih.gov/26593410/).
+1. [McAllister SD et al., Mol Cancer Ther 2007 — cannabidiol as a novel inhibitor of Id-1 gene expression in aggressive breast cancer cells](https://pubmed.ncbi.nlm.nih.gov/18025276/).
+2. [Smith LA et al., Cochrane 2015 — cannabinoids for chemotherapy-induced nausea](https://pubmed.ncbi.nlm.nih.gov/26561338/).
 3. [Bergamaschi et al., 2011 — CBD and anxiety](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 4. [Shannon et al., 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 5. [Калькулятор CBD](https://thecbd.ru/calculator/).

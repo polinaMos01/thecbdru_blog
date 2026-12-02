@@ -117,7 +117,7 @@ CBD-масло — натуральная добавка на основе ка�
 
 ## Источники
 
-1. [Pertwee RG, Br J Pharmacol 2008 — diverse CB1 and CB2 receptor pharmacology](https://pubmed.ncbi.nlm.nih.gov/18245819/).
+1. [Pertwee RG, Br J Pharmacol 2008 — diverse CB1 and CB2 receptor pharmacology](https://pubmed.ncbi.nlm.nih.gov/17828291/).
 2. [Bergamaschi et al., Neuropsychopharmacology 2011 — CBD and social anxiety](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 3. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 4. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).

@@ -112,7 +112,7 @@
 ## Источники
 
 1. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
-2. [Shear MK, NEJM 2015 — complicated grief](https://pubmed.ncbi.nlm.nih.gov/25970055/).
+2. [Shear MK, NEJM 2015 — complicated grief](https://pubmed.ncbi.nlm.nih.gov/25564898/).
 3. [Zisook & Shear, World Psychiatry 2009 — grief and bereavement](https://pubmed.ncbi.nlm.nih.gov/19516922/).
 4. [МКБ-11: Disorders specifically associated with stress](https://icd.who.int/).
 5. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).

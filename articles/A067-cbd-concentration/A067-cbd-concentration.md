@@ -165,7 +165,7 @@
 
 ## Источники
 
-1. [Pavlovic R et al. — commercial CBD products quality analysis](https://pubmed.ncbi.nlm.nih.gov/29996522/).
+1. [Pavlovic R et al. — commercial CBD products quality analysis](https://pubmed.ncbi.nlm.nih.gov/29783790/).
 2. [Millar SA et al., Front Pharmacol 2018 — CBD pharmacokinetics review](https://pubmed.ncbi.nlm.nih.gov/30534073/).
 3. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 4. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
