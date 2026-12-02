@@ -113,7 +113,7 @@ CBD встраивается в этот список как ежедневна�
 ## Источники
 
 1. [Russo EB, 2008 — clinical endocannabinoid deficiency and fibromyalgia](https://pubmed.ncbi.nlm.nih.gov/18404144/).
-2. [van de Donk T et al., Pain 2019 — CBD/THC for fibromyalgia pain](https://pubmed.ncbi.nlm.nih.gov/30735627/).
+2. [van de Donk T et al., Pain 2019 — analgesic effects of inhaled cannabis in fibromyalgia](https://pubmed.ncbi.nlm.nih.gov/30585986/).
 3. [Shannon et al., 2019](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 4. [Bergamaschi et al., 2011](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 5. [Калькулятор CBD](https://thecbd.ru/calculator/).

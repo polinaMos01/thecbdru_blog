@@ -112,8 +112,8 @@
 
 1. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 2. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
-3. Beck AT — cognitive therapy of depression research (PubMed-ссылка к уточнению).
-4. [Burns DD — cognitive distortions and the body-mind problem](https://pubmed.ncbi.nlm.nih.gov/7212160/).
+3. [Beck AT, Am J Psychiatry 2008 — the evolution of the cognitive model of depression and its neurobiological correlates](https://pubmed.ncbi.nlm.nih.gov/18628348/).
+4. Burns DD — cognitive distortions and the body-mind problem (ссылка к уточнению).
 5. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 6. [Motherplant 3000 мг, 30 мл](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 7. [CannaStyle: 100 капсул по 10 мг](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

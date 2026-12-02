@@ -94,7 +94,7 @@ CBD-масло хорошо подходит для постковидной б�
 
 1. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 2. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
-3. Jahrami et al., Sleep Med 2021 — sleep problems during COVID-19 pandemic (PubMed-ссылка к уточнению).
+3. [Jahrami H et al., J Clin Sleep Med 2021 — sleep problems during COVID-19 pandemic](https://pubmed.ncbi.nlm.nih.gov/33108269/).
 4. [WHO: Post COVID-19 condition](https://www.who.int/teams/health-care-readiness/post-covid-19-condition).
 5. [Nalbandian et al., Nat Med 2021 — post-acute COVID-19 syndrome](https://pubmed.ncbi.nlm.nih.gov/33753937/).
 6. [NICE guideline NG188 — managing the long-term effects of COVID-19](https://www.nice.org.uk/guidance/ng188).

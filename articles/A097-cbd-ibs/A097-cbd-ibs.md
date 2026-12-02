@@ -193,7 +193,7 @@ CBD-масло при СРК работает по ключевым точкам
 1. [Russo EB, 2008 — clinical endocannabinoid deficiency and IBS](https://pubmed.ncbi.nlm.nih.gov/18404144/).
 2. [Bergamaschi et al., 2011 — CBD and anxiety](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 3. [Shannon et al., 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
-4. [Izzo AA et al., Gastroenterology 2011 — endocannabinoid system and GI tract](https://pubmed.ncbi.nlm.nih.gov/21640114/).
+4. [Izzo AA et al., Handb Exp Pharmacol 2015 — endocannabinoids and the digestive tract](https://pubmed.ncbi.nlm.nih.gov/26408170/).
 5. [Калькулятор CBD](https://thecbd.ru/calculator/).
 6. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 7. [CannaStyle](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

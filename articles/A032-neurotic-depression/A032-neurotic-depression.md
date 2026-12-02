@@ -95,7 +95,7 @@
 
 1. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
 2. [Cipriani A et al., Lancet 2018 — comparative efficacy of 21 antidepressants](https://pubmed.ncbi.nlm.nih.gov/29477251/).
-3. McCullough Jr. — CBASP for chronic depression (PubMed-ссылка к уточнению).
+3. [Keller MB et al., NEJM 2000 — CBASP for chronic depression](https://pubmed.ncbi.nlm.nih.gov/10816183/).
 4. [Keller et al., NEJM 2000 — nefazodone, CBASP, and the combination for chronic depression](https://pubmed.ncbi.nlm.nih.gov/10816183/).
 5. [МКБ-11: Persistent depressive disorder](https://icd.who.int/).
 6. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).

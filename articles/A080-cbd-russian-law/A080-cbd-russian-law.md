@@ -118,7 +118,7 @@
 ## Источники
 
 1. [Федеральный закон №3-ФЗ «О наркотических средствах и психотропных веществах»](https://www.consultant.ru/document/cons_doc_LAW_17437/).
-2. [Постановление Правительства РФ №681 — Перечень](https://www.consultant.ru/document/cons_doc_LAW_14576/).
+2. [Постановление Правительства РФ №681 — Перечень](https://www.consultant.ru/document/cons_doc_LAW_19243/).
 3. [Технический регламент ТС 021/2011 — безопасность пищевой продукции](https://www.eaeunion.org/).
 4. [WHO Expert Committee on Drug Dependence 2017 — CBD review](https://www.who.int/publications/i/item/WHO-MVP-EMP-2018-02).
 5. [Калькулятор CBD](https://thecbd.ru/calculator/).

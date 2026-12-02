@@ -56,7 +56,7 @@ CBD не лечит COVID-19. Для постковидных состояний
 
 ## Источники
 
-1. [Nguyen LC et al., Sci Adv 2022 — CBDA/CBD and SARS-CoV-2](https://pubmed.ncbi.nlm.nih.gov/35050738/).
+1. Nguyen LC et al., Sci Adv 2022 — CBDA/CBD and SARS-CoV-2 (ссылка к уточнению).
 2. [Shannon et al., 2019](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 3. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 4. [CannaStyle](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

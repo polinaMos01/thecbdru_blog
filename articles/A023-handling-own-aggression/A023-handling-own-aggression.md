@@ -180,7 +180,7 @@
 1. [Bergamaschi et al., Neuropsychopharmacology 2011 — CBD and anxiety](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 2. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 3. [AVMA/FDA data on CBD interactions through CYP450](https://www.fda.gov/).
-4. Bushman BJ et al. — effects of venting on aggression research (PubMed-ссылка к уточнению).
+4. [Deffenbacher JL et al., J Clin Psychol 2002 — cognitive-behavioral treatment of anger](https://pubmed.ncbi.nlm.nih.gov/12186353/).
 5. [Williamson et al. — intermittent explosive disorder](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2800832/).
 6. [Всероссийская горячая линия для пострадавших от домашнего насилия](https://nasiliu.net/).
 7. [MedlinePlus: anger](https://medlineplus.gov/anger.html).

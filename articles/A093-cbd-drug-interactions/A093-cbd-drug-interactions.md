@@ -200,7 +200,7 @@ CBD-масло взаимодействует с некоторыми препа
 
 ## Источники
 
-1. Brown JD, Winterstein AG, J Clin Med 2019 — CBD drug interactions (PubMed-ссылка к уточнению).
+1. [Brown JD, Winterstein AG, J Clin Med 2019 — potential adverse drug events and drug-drug interactions with CBD](https://pubmed.ncbi.nlm.nih.gov/31288397/).
 2. [Gaston et al., 2017 — CBD and antiepileptic drugs interactions](https://pubmed.ncbi.nlm.nih.gov/28782097/).
 3. [FDA data on CBD interactions](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
 4. [Калькулятор CBD](https://thecbd.ru/calculator/).

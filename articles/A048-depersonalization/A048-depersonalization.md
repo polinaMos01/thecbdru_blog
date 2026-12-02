@@ -90,7 +90,7 @@
 ## Источники
 
 1. [Blessing et al., Neurotherapeutics 2015 — CBD as anxiolytic](https://pubmed.ncbi.nlm.nih.gov/26341731/).
-2. [Hunter et al., J Clin Psychiatry 2003 — depersonalisation and derealisation review](https://pubmed.ncbi.nlm.nih.gov/12608825/).
+2. [Simeon D, CNS Drugs 2004 — depersonalisation disorder: a contemporary overview](https://pubmed.ncbi.nlm.nih.gov/15089102/).
 3. [Simeon D, CNS Drugs 2004 — depersonalisation disorder](https://pubmed.ncbi.nlm.nih.gov/15089102/).
 4. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 5. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).

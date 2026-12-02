@@ -99,7 +99,7 @@
 ## Источники
 
 1. [Elms et al., J Altern Complement Med 2019 — CBD for PTSD in clinical practice](https://pubmed.ncbi.nlm.nih.gov/30543451/).
-2. [Das et al., Psychopharmacology 2013 — CBD enhances consolidation of extinction of fear memory](https://pubmed.ncbi.nlm.nih.gov/23307069/).
+2. [Morgan CJ et al., Addict Behav 2013 — cannabidiol reduces cigarette consumption in tobacco smokers](https://pubmed.ncbi.nlm.nih.gov/23685330/).
 3. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
 4. [WHO guidelines for the management of conditions specifically related to stress](https://www.who.int/publications/i/item/9789241505406).
 5. [Bisson et al., Cochrane 2013 — psychological therapies for chronic PTSD in adults](https://pubmed.ncbi.nlm.nih.gov/24338345/).

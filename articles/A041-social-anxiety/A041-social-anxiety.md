@@ -91,8 +91,8 @@
 
 1. [Bergamaschi et al., Neuropsychopharmacology 2011 — CBD reduces anxiety induced by simulated public speaking in treatment-naïve social phobia patients](https://pubmed.ncbi.nlm.nih.gov/21307846/).
 2. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
-3. Clark & Wells cognitive model of social phobia — review (PubMed-ссылка к уточнению).
-4. Heimberg et al. — cognitive-behavioral group therapy for social anxiety (PubMed-ссылка к уточнению).
+3. [Clark DM, Wells A, 1995 — cognitive model of social phobia (Heimberg RG et al., eds, Social phobia: diagnosis, assessment and treatment) — книга, не PubMed](about:blank).
+4. [Heimberg RG et al., Arch Gen Psychiatry 1998 — cognitive-behavioral group therapy vs phenelzine for social phobia](https://pubmed.ncbi.nlm.nih.gov/9862558/).
 5. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 6. [NICE: Social anxiety disorder — recognition, assessment and treatment](https://www.nice.org.uk/guidance/cg159).
 7. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).

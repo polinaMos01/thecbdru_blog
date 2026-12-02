@@ -151,7 +151,7 @@ CBD-масло не антиаллергический препарат и не 
 
 ## Источники
 
-1. [Vuolo F et al., Mediators Inflamm 2015 — CBD anti-inflammatory and immunomodulatory effects](https://pubmed.ncbi.nlm.nih.gov/26713046/).
+1. [Vuolo F et al., Eur J Pharmacol 2019 — cannabidiol reduces airway inflammation and fibrosis](https://pubmed.ncbi.nlm.nih.gov/30481497/).
 2. [Shannon et al., 2019](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 3. [Калькулятор CBD](https://thecbd.ru/calculator/).
 4. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).

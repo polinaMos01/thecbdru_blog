@@ -47,6 +47,6 @@
 
 ## Источники
 
-1. Hill MN, McEwen BS, Neuropharmacology 2010 — endocannabinoid signaling in stress (PubMed-ссылка к уточнению).
+1. [Hill MN, McEwen BS, Prog Neuropsychopharmacol Biol Psychiatry 2010 — involvement of the endocannabinoid system in the neurobehavioural effects of stress](https://pubmed.ncbi.nlm.nih.gov/19903506/).
 2. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 3. [CannaStyle](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).

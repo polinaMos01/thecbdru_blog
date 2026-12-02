@@ -121,7 +121,7 @@ CBD и ТГК — разные молекулы с разным действие
 
 1. [WHO Expert Committee on Drug Dependence, 2017 — CBD critical review](https://www.who.int/publications/i/item/WHO-MVP-EMP-2018-02).
 2. [Iffland & Grotenhermen, 2017 — safety of CBD](https://pubmed.ncbi.nlm.nih.gov/28861514/).
-3. Babalonis et al., 2017 — CBD does not produce reinforcing effects (PubMed-ссылка к уточнению).
+3. [Babalonis S et al., Drug Alcohol Depend 2017 — oral cannabidiol does not produce a signal for abuse liability](https://pubmed.ncbi.nlm.nih.gov/28088032/).
 4. [Hurd YL et al., Am J Psychiatry 2019 — CBD for cue-induced craving in heroin users](https://pubmed.ncbi.nlm.nih.gov/31109198/).
 5. [Калькулятор CBD](https://thecbd.ru/calculator/).
 6. [Motherplant 3000 мг](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).

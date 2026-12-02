@@ -113,7 +113,7 @@ CBD-масло для животных — хороший инструмент �
 
 1. [Gamble et al., Front Vet Sci 2018 — CBD pharmacokinetics and safety in dogs](https://pubmed.ncbi.nlm.nih.gov/30083539/).
 2. [Morris et al., Front Vet Sci 2020 — CBD for behavioral issues in dogs](https://pubmed.ncbi.nlm.nih.gov/33195551/).
-3. [Overall KL — Manual of clinical behavioral medicine for dogs and cats](https://pubmed.ncbi.nlm.nih.gov/23540547/).
+3. Overall KL — Manual of clinical behavioral medicine for dogs and cats (ссылка к уточнению).
 4. [AVMA/FDA data on CBD interactions through CYP450 in animals](https://www.fda.gov/).
 5. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 6. [Каталог CBD для животных на thecbd.ru](https://thecbd.ru/catalog/cbd-dlya-zhivotnykh/).

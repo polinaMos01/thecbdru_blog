@@ -88,8 +88,8 @@
 
 1. [Shannon et al., Perm J 2019 — CBD in anxiety and sleep](https://pubmed.ncbi.nlm.nih.gov/30624194/).
 2. [FDA data on CBD interactions through CYP450](https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding).
-3. Novaco RW — anger regulation research (PubMed-ссылка к уточнению).
-4. [Deffenbacher et al., J Clin Psychol 2003 — CBT for anger](https://pubmed.ncbi.nlm.nih.gov/12632323/).
+3. [Novaco RW, Am J Community Psychol 1977 — stress inoculation for anger management](https://pubmed.ncbi.nlm.nih.gov/910754/).
+4. [Deffenbacher JL et al., J Clin Psychol 2002 — cognitive-behavioral treatment of anger](https://pubmed.ncbi.nlm.nih.gov/12186353/).
 5. [Калькулятор CBD на thecbd.ru](https://thecbd.ru/calculator/).
 6. [Motherplant 3000 мг, 30 мл](https://thecbd.ru/catalog/maslo-kbd/maslo-kbd-motherplant-izolyat-3000mg-10/).
 7. [CannaStyle: 100 капсул по 10 мг](https://thecbd.ru/catalog/cbd-v-kapsulakh/cbd-kapsuly-1000-mg-100-sht-po-10-mg-cannastyle/).
