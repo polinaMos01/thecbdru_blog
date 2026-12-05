@@ -13,6 +13,15 @@
 
 Последнее обновление: 2026-12-05.
 
+## Статьи, которые есть на сайте, но нет в репо
+
+Из sitemap найдены URLы, на которые у нас нет собственной переработанной MD. По состоянию на 2026-12-05 эти темы не закрыты:
+
+- **«Влияние стресса на здоровье»** - `https://thecbd.ru/blog/psikhologicheskie-problemy/stress-i-ego-vliyanie-na-organizm-cheloveka-kak-stressovaya-reaktsiya-vliyaet-na-sostoyanie-zdorovya/` - клиент не передал оригинал для переработки, темы такой в `original-user-provided.txt` нет. Запросить оригинал у клиента.
+- **«Эффекты CBD - как работают препараты» (efekty-cbd-kak-rabotayut-preparaty)** - привязано к A055 (`Каннабидиол в действии: тайны и влияние на наш организм`), это **тот же оригинал** клиента. Статья есть, URL привязан.
+- **«Бессонница: причины и методы лечения» (bessonnitsa-prichiny-lechenie)** - A052, URL исправлен 2026-12-05.
+- **«CBD и снятие зависимости от антидепрессантов» (kak-ispolzovanie-cbd-pomoch-v-snyatii-zavisimosti-ot-antidepressantov)** - A097 переписана 2026-12-05 под правильную тему (раньше в папке была ошибочно статья про СРК).
+
 | № | Slug | Статус | URL на сайте | Пометка |
 |---|------|--------|--------------|---------|
 | 1 | A001-kitten-adaptation | published | https://thecbd.ru/blog/zdorove-zhivotnykh/kak-pomoch-kotenku-privyknut-k-novomu-domu-kak-oblegchit-pereezd-i-privykanie/ | OK |
@@ -69,10 +78,10 @@
 | 52 | A049-panic-attack-what-is | fact_check | https://thecbd.ru/blog/psikhologicheskie-problemy/chto-takoe-panicheskaya-ataka-i-pochemu-ona-voznikaet/ |  |
 | 53 | A050-cbd-oil-what-is | fact_check | https://thecbd.ru/blog/obzory-i-novosti/cbd-maslo-chto-eto/ |  |
 | 54 | A051-cbd-oil-how-to-take | fact_check | https://thecbd.ru/blog/obzory-i-novosti/cbd-maslo-kak-upotreblyat/ |  |
-| 55 | A052-insomnia-causes-treatment | fact_check | https://thecbd.ru/blog/psikhologicheskie-problemy/kak-pobedit-bessonnitsu-bystro-usnut-i-nauchitsya-delat-eto-legko-kak-vzroslym-zasypat-bez-preparato/ |  |
+| 55 | A052-insomnia-causes-treatment | fact_check | https://thecbd.ru/blog/psikhologicheskie-problemy/bessonnitsa-prichiny-lechenie/ | URL исправлен 2026-12-05 |
 | 56 | A053-cbd-in-medicine | fact_check | https://thecbd.ru/blog/profilaktika-zdorovya/cbd-v-medicine/ |  |
 | 57 | A054-cbd-oil-pros-cons | fact_check | https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/maslo-cbd-polza-i-vred/ |  |
-| 58 | A055-cbd-mechanism | fact_check | https://thecbd.ru/blog/obzory-i-novosti/raschet-dozirovki-kbd-cbd/ |  |
+| 58 | A055-cbd-mechanism | fact_check | https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/efekty-cbd-kak-rabotayut-preparaty/ | URL исправлен 2026-12-05; raschet-dozirovki закреплён за A066 |
 | 59 | A056-q10-aging | fact_check | https://thecbd.ru/blog/profilaktika-zdorovya/koenzim-q10-i-starenie/ | Новая с нуля (Q10, не CBD) |
 | 60 | A057-q10-heart | fact_check | https://thecbd.ru/blog/profilaktika-zdorovya/koenzim-q10-dlya-serdtsa/ | Новая с нуля (Q10, не CBD) |
 | 61 | A058-cbd-stats-2026 | fact_check | https://thecbd.ru/blog/obzory-i-novosti/statistika-dannye-i-ispolzovanie-cbd-v-2024-godu/ |  |
@@ -114,7 +123,7 @@
 | 97 | A094-cbd-foods | fact_check | https://thecbd.ru/blog/obzory-i-novosti/produkty-s-cbd-vkusno-i-polezno/ |  |
 | 98 | A095-cbd-arthritis | editing | https://thecbd.ru/blog/profilaktika-zdorovya/lechenie-artrita-cbd-kbd/ |  |
 | 99 | A096-cbd-diabetes | fact_check | https://thecbd.ru/blog/profilaktika-zdorovya/kannabidiol-cbd-v-lechenii-diabeta-mekhanizmy-deystviya-i-nauchnye-issledovaniya/ |  |
-| 100 | A097-cbd-ibs | fact_check | https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-i-vospalitelnaya-bolezn-kishechnika/ |  |
+| 100 | A097-cbd-ibs | fact_check | (нет на сайте, подобрать) | **Тема переписана 2026-12-05**: оригинал клиента - «CBD и снятие зависимости от антидепрессантов». Раньше по ошибке в финальной MD была статья про СРК (дубль A128). Для этой темы отдельного URL в sitemap не нашлось - подобрать, возможно это ID 22227 `/obzory-i-novosti/kak-ispolzovanie-cbd-kbd-mozhet-pomoch-v-snyatii-zavisimosti-ot-antidepressantov/` |
 | 101 | A098-cbd-epilepsy-mechanism | editing | https://thecbd.ru/blog/profilaktika-zdorovya/rol-cbd-kbd-v-lechenii-epilepsii-mekhanizmy-deystviya-i-rezultaty-klinicheskikh-issledovaniy/ |  |
 | 102 | A099-cbd-alzheimer | editing | https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-maslo-i-bolezn-altsgeymera/ |  |
 | 103 | A100-cbd-pre-event-anxiety | fact_check | https://thecbd.ru/blog/obzory-i-novosti/mgnovennoe-reshenie-dlya-paniki-i-stressa-kak-cbd-pomogaet-spravitsya-s-volneniem/ |  |
