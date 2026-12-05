@@ -2,3 +2,9 @@
 .env
 *.token
 __pycache__/
+
+# PDF-экспорты и временные файлы (генерируются из MD)
+pdf-exports/*.pdf
+pdf-exports/*.zip
+check-results.md
+

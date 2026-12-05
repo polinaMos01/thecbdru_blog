@@ -1,0 +1,127 @@
+@page {
+  size: A4;
+  margin: 20mm 18mm 20mm 18mm;
+}
+
+body {
+  font-family: 'DejaVu Serif', 'Liberation Serif', serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  color: #1a1a1a;
+  max-width: 100%;
+  margin: 0;
+}
+
+/* Скрываем служебный заголовок pandoc — H1 уже в теле статьи */
+h1.title, header#title-block-header, .title {
+  display: none !important;
+}
+
+h1 {
+  font-family: 'DejaVu Sans', 'Liberation Sans', sans-serif;
+  font-size: 22pt;
+  font-weight: 700;
+  color: #0a4a3a;
+  margin: 0 0 18pt 0;
+  line-height: 1.25;
+  border-bottom: 2px solid #0a4a3a;
+  padding-bottom: 8pt;
+}
+
+h2 {
+  font-family: 'DejaVu Sans', 'Liberation Sans', sans-serif;
+  font-size: 15pt;
+  font-weight: 700;
+  color: #0a4a3a;
+  margin: 24pt 0 10pt 0;
+  page-break-after: avoid;
+}
+
+h3 {
+  font-family: 'DejaVu Sans', 'Liberation Sans', sans-serif;
+  font-size: 12pt;
+  font-weight: 700;
+  color: #333;
+  margin: 18pt 0 8pt 0;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 10pt 0;
+  text-align: justify;
+}
+
+blockquote {
+  background: #fff7e6;
+  border-left: 4px solid #d97706;
+  margin: 12pt 0;
+  padding: 10pt 14pt;
+  color: #333;
+  font-size: 10.5pt;
+}
+
+blockquote p {
+  margin: 0;
+}
+
+ul, ol {
+  margin: 0 0 12pt 0;
+  padding-left: 22pt;
+}
+
+li {
+  margin-bottom: 5pt;
+}
+
+strong {
+  font-weight: 700;
+  color: #0a4a3a;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 12pt 0;
+  width: 100%;
+  font-size: 10.5pt;
+  page-break-inside: avoid;
+}
+
+th {
+  background: #e8f5ef;
+  color: #0a4a3a;
+  font-weight: 700;
+  text-align: left;
+  padding: 7pt 9pt;
+  border: 1px solid #c0dcd0;
+}
+
+td {
+  padding: 6pt 9pt;
+  border: 1px solid #d5e5dd;
+  vertical-align: top;
+}
+
+a {
+  color: #0a4a3a;
+  text-decoration: none;
+  border-bottom: 1px dotted #0a4a3a;
+}
+
+code {
+  font-family: 'DejaVu Sans Mono', monospace;
+  background: #f2f2f2;
+  padding: 1pt 4pt;
+  font-size: 10pt;
+  border-radius: 2px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #bbb;
+  margin: 18pt 0;
+}
+
+/* HTML comment leaks protection */
+p:empty, p:has(> em:only-child:empty) {
+  display: none;
+}
