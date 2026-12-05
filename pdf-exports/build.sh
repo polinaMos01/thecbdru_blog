@@ -106,6 +106,7 @@ ARTICLES=(
   "A099-cbd-alzheimer"
   "A125-cbd-cardiovascular"
   "A134-cbd-depression"
+  "A135-stress-health-impact"
   "A091-mental-health-cbd"
   "A094-cbd-foods"
   "A098-cbd-epilepsy-mechanism"

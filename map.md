@@ -17,7 +17,6 @@
 
 Из sitemap найдены URLы, на которые у нас нет собственной переработанной MD. По состоянию на 2026-12-05 эти темы не закрыты:
 
-- **«Влияние стресса на здоровье»** - `https://thecbd.ru/blog/psikhologicheskie-problemy/stress-i-ego-vliyanie-na-organizm-cheloveka-kak-stressovaya-reaktsiya-vliyaet-na-sostoyanie-zdorovya/` - клиент не передал оригинал для переработки, темы такой в `original-user-provided.txt` нет. Запросить оригинал у клиента.
 - **«Эффекты CBD - как работают препараты» (efekty-cbd-kak-rabotayut-preparaty)** - привязано к A055 (`Каннабидиол в действии: тайны и влияние на наш организм`), это **тот же оригинал** клиента. Статья есть, URL привязан.
 - **«Бессонница: причины и методы лечения» (bessonnitsa-prichiny-lechenie)** - A052, URL исправлен 2026-12-05.
 - **«CBD и снятие зависимости от антидепрессантов» (kak-ispolzovanie-cbd-pomoch-v-snyatii-zavisimosti-ot-antidepressantov)** - A097 переписана 2026-12-05 под правильную тему (раньше в папке была ошибочно статья про СРК).
@@ -161,3 +160,4 @@
 | 135 | A132-cbd-sleep | fact_check | https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-maslo-dlya-khoroshego-sna-i-borby-s-bessonnitsey/ |  |
 | 136 | A133-cbd-fibromyalgia | fact_check | https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-maslo-dlya-oblegcheniya-simptomov-fibromialgii/ |  |
 | 137 | A134-cbd-depression | fact_check | https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-maslo-pri-depressii/ |  |
+| 138 | A135-stress-health-impact | fact_check | https://thecbd.ru/blog/psikhologicheskie-problemy/stress-i-ego-vliyanie-na-organizm-cheloveka-kak-stressovaya-reaktsiya-vliyaet-na-sostoyanie-zdorovya/ | Новая по оригиналу клиента 2026-12-05 |
