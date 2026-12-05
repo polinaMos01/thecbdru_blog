@@ -93,7 +93,7 @@
 - Нормализация сна;
 - Противовоспалительная поддержка.
 
-Для местного применения - отдельные CBD-кремы (это другой вопрос, см. [CBD в косметике](https://thecbd.ru/blog/kbd-dlya-cheloveka/kbd-v-kosmetike/)).
+Для местного применения - отдельные CBD-кремы (это другой вопрос, см. [CBD в косметике](https://thecbd.ru/blog/nauchnye-issledovaniya/kosmetika-s-cbd-novaya-era-ukhoda-za-kozhey/)).
 
 ## При пищевой аллергии
 

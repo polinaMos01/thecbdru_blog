@@ -36,9 +36,9 @@
 Беременным и кормящим CBD не применяется.
 
 **Для прикладных статей:**
-- [Эндоканнабиноидная система: главный регулятор баланса](https://thecbd.ru/blog/kbd-dlya-cheloveka/endokannabinoidnaya-sistema/) - общий обзор ЭКС
-- [Хронический стресс: короткое руководство](https://thecbd.ru/blog/kbd-dlya-cheloveka/khronicheskiy-stress/) - что делать
-- [Как работает CBD в организме](https://thecbd.ru/blog/kbd-dlya-cheloveka/kak-rabotaet-cbd/)
+- [Эндоканнабиноидная система: главный регулятор баланса](https://thecbd.ru/blog/nauchnye-issledovaniya/endokannabinoidnaya-sistema-sushchestvennaya-i-zagadochnaya-/) - общий обзор ЭКС
+- [Хронический стресс: короткое руководство](https://thecbd.ru/blog/psikhologicheskie-problemy/khronicheskiy-ili-permanentnyy-stress/) - что делать
+- [Как работает CBD в организме](https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/efekty-cbd-kak-rabotayut-preparaty/)
 
 ## Итоги
 

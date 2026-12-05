@@ -1,7 +1,7 @@
 # Что делать при бессоннице: короткий план
 
 > **К сомнологу** при хронической бессоннице больше 3 месяцев или подозрении на апноэ сна.
-> *Короткий план. Подробный разбор бессонницы - [основная статья](https://thecbd.ru/blog/kbd-dlya-cheloveka/bessonnitsa-simptomy-prichiny-lechenie/). Про использование CBD для сна - [отдельное руководство](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-maslo-dlya-sna/).*
+> *Короткий план. Подробный разбор бессонницы - [основная статья](https://thecbd.ru/blog/psikhologicheskie-problemy/bessonnitsa-prichiny-lechenie/). Про использование CBD для сна - [отдельное руководство](https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-maslo-dlya-khoroshego-sna-i-borby-s-bessonnitsey/).*
 
 Не можете заснуть или спите плохо - быстрый план действий на сегодня вечером, на эту неделю и на ближайший месяц, если своими силами не удаётся.
 

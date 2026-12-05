@@ -82,10 +82,10 @@ CBD-масло хорошо подходит как ежедневная под�
 Если принимаете постоянную терапию (антидепрессанты, антикоагулянты, противоэпилептические), согласуйте добавление CBD с лечащим врачом - возможны взаимодействия через печёночную систему CYP450 (система цитохромов печени).[2] Беременным и кормящим CBD не применяется.
 
 **См. также про стресс:**
-- [Виды стресса по характеру и источнику](https://thecbd.ru/blog/kbd-dlya-cheloveka/vidy-stressa/)
-- [Симптомы стресса: по каким признакам понять](https://thecbd.ru/blog/kbd-dlya-cheloveka/simptomy-stressa/)
-- [Хронический стресс: руководство](https://thecbd.ru/blog/kbd-dlya-cheloveka/khronicheskiy-stress/)
-- [Последствия сильного стресса](https://thecbd.ru/blog/kbd-dlya-cheloveka/posledstviya-silnogo-stressa/)
+- [Виды стресса по характеру и источнику](https://thecbd.ru/blog/psikhologicheskie-problemy/stress-chto-eto-takoe-i-kakim-on-byvaet-prostymi-slovami-o-vidakh-reaktsiy-v-psikhologii-s-primerami/)
+- [Симптомы стресса: по каким признакам понять](https://thecbd.ru/blog/psikhologicheskie-problemy/simptomy-povedencheskie-priznaki-i-proyavleniya-stressa/)
+- [Хронический стресс: руководство](https://thecbd.ru/blog/psikhologicheskie-problemy/khronicheskiy-ili-permanentnyy-stress/)
+- [Последствия сильного стресса](https://thecbd.ru/blog/psikhologicheskie-problemy/posledstviya-silnogo-stressa-chto-budet-esli-postoyanno-nervnichat/)
 
 ## Частые вопросы
 
@@ -93,7 +93,7 @@ CBD-масло хорошо подходит как ежедневная под�
 
 **Из истощения можно вернуться на предыдущую стадию?** При системной помощи - да, но это долго. Месяцы, иногда больше года. Важно не пытаться вернуться к прежнему темпу сразу - высокий риск повторного срыва.
 
-**Чем отличается стадия сопротивления от выгорания?** Выгорание - это разновидность состояния на границе сопротивления и истощения в профессиональной сфере. Про него подробнее - в [отдельной статье](https://thecbd.ru/blog/kbd-dlya-cheloveka/vygoranie-na-rabote/).
+**Чем отличается стадия сопротивления от выгорания?** Выгорание - это разновидность состояния на границе сопротивления и истощения в профессиональной сфере. Про него подробнее - в [отдельной статье](https://thecbd.ru/blog/psikhologicheskie-problemy/kak-kazhdyy-den-spravlyatsya-so-stressom/).
 
 **Помогает ли CBD в стадии тревоги?** Обычно нет. Там работает сам организм, и приглушать его пиковую мобилизацию чаще не нужно. CBD раскрывается, когда нужно системно снижать фоновый тонус.
 

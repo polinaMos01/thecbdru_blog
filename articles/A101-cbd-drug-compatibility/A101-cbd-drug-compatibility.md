@@ -1,7 +1,7 @@
 # Совместимость CBD с лекарствами: что проверить перед курсом
 
 
-Коротко про практику. Подробный разбор механизма - [A093](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-i-lekarstvennye-sredstva-sochetanie-vzaimodeystvie/).
+Коротко про практику. Подробный разбор механизма - [A093](https://thecbd.ru/blog/profilaktika-zdorovya/kak-cbd-kbd-vzaimodeystvuet-s-drugimi-lekarstvennymi-preparatami/).
 
 ## Главный принцип: разделять приёмы
 
@@ -45,7 +45,7 @@
 
 ## Итоги
 
-Большинство препаратов совместимы при разделении приёмов. Красные флаги (варфарин, ПЭП (противоэпилептические препараты), иммунодепрессанты) - обязательно к врачу. Детали - в [A093](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-i-lekarstvennye-sredstva-sochetanie-vzaimodeystvie/).
+Большинство препаратов совместимы при разделении приёмов. Красные флаги (варфарин, ПЭП (противоэпилептические препараты), иммунодепрессанты) - обязательно к врачу. Детали - в [A093](https://thecbd.ru/blog/profilaktika-zdorovya/kak-cbd-kbd-vzaimodeystvuet-s-drugimi-lekarstvennymi-preparatami/).
 
 
 **При постоянной терапии - согласуйте приём CBD с врачом. Беременным и кормящим CBD не применяется.**

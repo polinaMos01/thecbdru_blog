@@ -90,3 +90,12 @@
 
 ### Авторство и экспертность
 - Если тема требует профильного врача, которого у thecbd.ru нет в экспертах, - не публиковать статью без согласования. Пример: «Неврология» (A002) помечена blocked до привлечения невролога-консультанта.
+
+## Правила 2026-12-05 (вторая правка) - внутренние ссылки
+
+Внутренние ссылки между статьями на сайте используют старые URLы блога. Нельзя придумывать новые slugs - сайт отдаст 404, SEO потеряется.
+
+**Источник истины для URLов** - sitemap сайта: `https://thecbd.ru/sitemap-iblock-29.xml`. Разделы блога: `/blog/psikhologicheskie-problemy/`, `/blog/profilaktika-zdorovya/`, `/blog/obzory-i-novosti/`, `/blog/spravochnik-poleznykh-svoystv-kbd/`, `/blog/nevrologiya/`, `/blog/zdorove-zhivotnykh/`, `/blog/nauchnye-issledovaniya/`, `/blog/zozh/`.
+
+**Запрет:** раздел `/blog/kbd-dlya-cheloveka/` не существует - любые ссылки, ведущие туда, ломаются. Если старый URL не найден в sitemap - либо найти реальный slug, либо убрать ссылку.
+

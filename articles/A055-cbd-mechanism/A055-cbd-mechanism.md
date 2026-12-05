@@ -92,9 +92,9 @@ CBD работает иначе - непрямо. Он не связываетс
 При постоянной терапии - согласуйте с врачом (взаимодействия через CYP450). Беременным и кормящим CBD не применяется.
 
 **Для прикладных вопросов:**
-- [Как работает CBD при эпилепсии: детально](https://thecbd.ru/blog/kbd-dlya-cheloveka/kak-cbd-rabotaet-pri-epilepsii/)
-- [ЭКС и стресс](https://thecbd.ru/blog/kbd-dlya-cheloveka/endokannabinoidnaya-sistema-stress/)
-- [Полное руководство по CBD](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-maslo-polnoe-rukovodstvo/)
+- [Как работает CBD при эпилепсии: детально](https://thecbd.ru/blog/profilaktika-zdorovya/rol-cbd-kbd-v-lechenii-epilepsii-mekhanizmy-deystviya-i-rezultaty-klinicheskikh-issledovaniy/)
+- [ЭКС и стресс](https://thecbd.ru/blog/nauchnye-issledovaniya/endokannabinoidnaya-sistema-sushchestvennaya-i-zagadochnaya-/)
+- [Полное руководство по CBD](https://thecbd.ru/blog/obzory-i-novosti/cbd-maslo-sostav-svoystva-instruktsiya-i-mery-predostorozhnosti/)
 
 ## Частые вопросы
 

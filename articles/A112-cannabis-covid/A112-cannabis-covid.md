@@ -25,7 +25,7 @@ CBD активно изучается в контексте COVID-19 и пост
 
 **4. Фоновое воспаление.**
 
-Подробнее - [отдельная статья про постковидную бессонницу](https://thecbd.ru/blog/kbd-dlya-cheloveka/bessonnitsa-posle-kovida/).
+Подробнее - [отдельная статья про постковидную бессонницу](https://thecbd.ru/blog/psikhologicheskie-problemy/bessonnitsa-posle-kovida-kak-lechitsya-i-chto-delat-s-narusheniem-sna-posle-koronavirusa/).
 
 ## Схема при постковиде
 

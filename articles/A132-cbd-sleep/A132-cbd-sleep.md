@@ -96,11 +96,11 @@
 
 ### Постковидная бессонница
 
-См. [отдельную статью](https://thecbd.ru/blog/kbd-dlya-cheloveka/bessonnitsa-posle-kovida/).
+См. [отдельную статью](https://thecbd.ru/blog/psikhologicheskie-problemy/bessonnitsa-posle-kovida-kak-lechitsya-i-chto-delat-s-narusheniem-sna-posle-koronavirusa/).
 
 ### Бессонница у пожилых
 
-У пожилых бензодиазепины повышают риск падений, и CBD обсуждают с врачом как более мягкий вариант поддержки сна. См. [отдельную статью](https://thecbd.ru/blog/kbd-dlya-cheloveka/bessonnitsa-u-pozhilykh/).
+У пожилых бензодиазепины повышают риск падений, и CBD обсуждают с врачом как более мягкий вариант поддержки сна. См. [отдельную статью](https://thecbd.ru/blog/psikhologicheskie-problemy/bessonnitsa-u-pozhilykh-lyudey-chto-delat-dlya-lecheniya-rasstroystva-sna-i-kak-borotsya-s-insomniey/).
 
 ### Бессонница на фоне стресса
 

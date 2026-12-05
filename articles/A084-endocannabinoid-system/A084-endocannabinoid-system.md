@@ -115,8 +115,8 @@ CBD работает иначе, чем ТГК:
 При постоянной терапии - согласуйте с врачом. Беременным и кормящим CBD не применяется.
 
 **Для более прикладных статей по ЭКС:**
-- [ЭКС и стресс](https://thecbd.ru/blog/kbd-dlya-cheloveka/endokannabinoidnaya-sistema-stress/) - как ЭКС реагирует на стресс
-- [Как работает CBD в организме](https://thecbd.ru/blog/kbd-dlya-cheloveka/kak-rabotaet-cbd/) - простым языком
+- [ЭКС и стресс](https://thecbd.ru/blog/nauchnye-issledovaniya/endokannabinoidnaya-sistema-sushchestvennaya-i-zagadochnaya-/) - как ЭКС реагирует на стресс
+- [Как работает CBD в организме](https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/efekty-cbd-kak-rabotayut-preparaty/) - простым языком
 
 ## Частые вопросы
 

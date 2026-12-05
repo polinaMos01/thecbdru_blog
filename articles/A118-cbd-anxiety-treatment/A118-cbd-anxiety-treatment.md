@@ -1,9 +1,9 @@
 # CBD-масло при тревожности: короткий практический гид
 
 > **К врачу** при панических атаках, выраженной тревожности, подозрении на тревожное расстройство. CBD - не замена психотерапии и назначенной терапии, а параллельная поддержка.
-> *Короткая инструкция. Подробно - [повышенная тревожность](https://thecbd.ru/blog/kbd-dlya-cheloveka/povyshennaya-trevozhnost/).*
+> *Короткая инструкция. Подробно - [повышенная тревожность](https://thecbd.ru/blog/psikhologicheskie-problemy/otkuda-beretsya-chuvstvo-povyshennoy-trevozhnosti/).*
 
-Подробно - в [A028](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-maslo-protiv-trevogi/) и [A113](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-trevozhnost/).
+Подробно - в [A028](https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-maslo-dlya-lecheniya-trevozhnosti/) и [A113](https://thecbd.ru/blog/psikhologicheskie-problemy/kbd-pri-trevoge/).
 
 ## Механизм - коротко
 
@@ -34,7 +34,7 @@ CBD действует через серотониновые 5-HT1A рецепт
 
 ## Итоги
 
-CBD-масло работает при тревожности через серотониновые 5-HT1A рецепторы. Ситуативно - 15-25 мг Motherplant 10% за час до события. Фоново - 10-15 мг вечером курсом. При тревожных расстройствах - обязательно психотерапия. При приёме СИОЗС (сертралин, эсциталопрам, пароксетин) начинать CBD с минимальной дозы 5 мг, разделять с антидепрессантом на 2+ часа, обсудить с психиатром. Подробнее в [A028](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-maslo-protiv-trevogi/) и [A113](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-trevozhnost/).
+CBD-масло работает при тревожности через серотониновые 5-HT1A рецепторы. Ситуативно - 15-25 мг Motherplant 10% за час до события. Фоново - 10-15 мг вечером курсом. При тревожных расстройствах - обязательно психотерапия. При приёме СИОЗС (сертралин, эсциталопрам, пароксетин) начинать CBD с минимальной дозы 5 мг, разделять с антидепрессантом на 2+ часа, обсудить с психиатром. Подробнее в [A028](https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-maslo-dlya-lecheniya-trevozhnosti/) и [A113](https://thecbd.ru/blog/psikhologicheskie-problemy/kbd-pri-trevoge/).
 
 ## Источники
 

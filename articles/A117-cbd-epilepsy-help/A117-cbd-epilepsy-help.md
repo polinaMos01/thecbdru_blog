@@ -2,7 +2,7 @@
 
 > **К неврологу-эпилептологу** обязательно. ПЭП (противоэпилептические препараты) - основа терапии эпилепсии, их не меняют самостоятельно. CBD-масло - ежедневная добавка параллельно ПЭП, с обязательным согласованием по CYP450 (система цитохромов печени) взаимодействиям.
 
-Коротко, подробный разбор - в [A008](https://thecbd.ru/blog/kbd-dlya-cheloveka/epilepsiya-chto-eto-kak-raspoznat-chto-delat-pri-pristupe/) и [A009](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-maslo-pri-epilepsii-chto-pokazyvayet-nauka/).
+Коротко, подробный разбор - в [A008](https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-maslo-kak-pomoshch-pri-epilepsii/) и [A009](https://thecbd.ru/blog/profilaktika-zdorovya/rol-cbd-kbd-v-lechenii-epilepsii-mekhanizmy-deystviya-i-rezultaty-klinicheskikh-issledovaniy/).
 
 ## Два разных контекста
 
@@ -42,7 +42,7 @@
 
 ## Итоги
 
-CBD-масло не заменит ПЭП. Это добавка для сна и тревожности. Приём обязательно согласовать с неврологом из-за CYP450 взаимодействий. Подробно в [A008](https://thecbd.ru/blog/kbd-dlya-cheloveka/epilepsiya-chto-eto-kak-raspoznat-chto-delat-pri-pristupe/) и [A009](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-maslo-pri-epilepsii-chto-pokazyvayet-nauka/).
+CBD-масло не заменит ПЭП. Это добавка для сна и тревожности. Приём обязательно согласовать с неврологом из-за CYP450 взаимодействий. Подробно в [A008](https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-maslo-kak-pomoshch-pri-epilepsii/) и [A009](https://thecbd.ru/blog/profilaktika-zdorovya/rol-cbd-kbd-v-lechenii-epilepsii-mekhanizmy-deystviya-i-rezultaty-klinicheskikh-issledovaniy/).
 
 ## Источники
 

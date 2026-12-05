@@ -1,9 +1,9 @@
 # CBD при болезни Альцгеймера: что реально может CBD-масло
 
 > **К неврологу** обязательно. CBD не лечит болезнь Альцгеймера, не останавливает её прогрессирование.
-> *Короткий дайджест. Подробный разбор - [основная статья по CBD при болезни Альцгеймера](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-i-bolezn-altsgeymera/).*
+> *Короткий дайджест. Подробный разбор - [основная статья по CBD при болезни Альцгеймера](https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-maslo-i-bolezn-altsgeymera/).*
 
-Коротко. Подробно - в [A099](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-pri-bolezni-altsgeymera/).
+Коротко. Подробно - в [A099](https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-maslo-i-bolezn-altsgeymera/).
 
 ## Главное
 
@@ -53,7 +53,7 @@
 
 ## Итоги
 
-CBD не лечит болезнь Альцгеймера. Для сопутствующих симптомов (сон, тревожность) - может быть полезной добавкой под контролем невролога. Для ухаживающих - поддержка сна и восстановления. Подробнее в [A099](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-pri-bolezni-altsgeymera/).
+CBD не лечит болезнь Альцгеймера. Для сопутствующих симптомов (сон, тревожность) - может быть полезной добавкой под контролем невролога. Для ухаживающих - поддержка сна и восстановления. Подробнее в [A099](https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-maslo-i-bolezn-altsgeymera/).
 
 ## Источники
 

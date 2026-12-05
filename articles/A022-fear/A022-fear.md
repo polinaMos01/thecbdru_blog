@@ -25,9 +25,9 @@
 
 **Фобия.** Устойчивый страх конкретного объекта или ситуации (высота, замкнутые пространства, пауки, самолёты). Сопровождается избеганием.
 
-**Паническая атака.** Внезапный острый пик страха с выраженными телесными симптомами. Длится 5-30 минут. Про панические атаки - в [отдельной статье](https://thecbd.ru/blog/kbd-dlya-cheloveka/panicheskie-ataki/).
+**Паническая атака.** Внезапный острый пик страха с выраженными телесными симптомами. Длится 5-30 минут. Про панические атаки - в [отдельной статье](https://thecbd.ru/blog/psikhologicheskie-problemy/kak-spravitsya-s-panicheskimi-atakami-metody-uspokoeniya-i-lechenie/).
 
-**Социальный страх.** Страх оценки другими. Про социальную тревожность - в [отдельной статье](https://thecbd.ru/blog/kbd-dlya-cheloveka/sotsialnaya-trevozhnost/).
+**Социальный страх.** Страх оценки другими. Про социальную тревожность - в [отдельной статье](https://thecbd.ru/blog/psikhologicheskie-problemy/kak-perestat-boyatsya-lyudey-i-stesnyatsya-obshchatsya-razbor-prichin-i-sposobov-preodoleniya-stesne/).
 
 **Страх после травмы.** Постоянная бдительность, страх повторения события. Основа ПТСР.
 

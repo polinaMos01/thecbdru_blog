@@ -76,8 +76,8 @@
 
 ## Подробнее по теме
 
-- [Бессонница после алкоголя](https://thecbd.ru/blog/kbd-dlya-cheloveka/bessonnitsa-posle-alkogolya/).
-- [Как справиться с собственной агрессией](https://thecbd.ru/blog/kbd-dlya-cheloveka/sobstvennaya-agressiya/) (если алкоголь - одна из причин).
+- [Бессонница после алкоголя](https://thecbd.ru/blog/psikhologicheskie-problemy/bessonnitsa-posle-zapoya-chto-delat-s-plokhim-snom-pri-upotreblenii-alkogolya-i-kak-usnut-bolnomu-al/).
+- [Как справиться с собственной агрессией](https://thecbd.ru/blog/psikhologicheskie-problemy/kak-spravitsya-s-agressiey-sposoby-borotsya-i-kontrolirovat-svoyu-agressivnost/) (если алкоголь - одна из причин).
 
 ## Наши продукты
 

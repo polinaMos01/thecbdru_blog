@@ -20,7 +20,7 @@
 
 Это не менее важно, чем CBD: сон 7-9 часов регулярно, движение 150+ минут в неделю, утренний солнечный свет, поддержание социальных контактов, психотерапия - и профилактически, и при симптомах, ограничение алкоголя и избыточного кофе, структура дня и смысл. CBD - одна из опор, не вся система.
 
-Подробнее про ментальное здоровье в целом - [отдельная статья](https://thecbd.ru/blog/kbd-dlya-cheloveka/psikhicheskoe-zdorove/).
+Подробнее про ментальное здоровье в целом - [отдельная статья](https://thecbd.ru/blog/psikhologicheskie-problemy/trevozhnye-rasstroystva-kak-maslo-cbd-mozhet-uluchshit-psikhicheskoe-zdorove/).
 
 ## Наши продукты
 
@@ -36,7 +36,7 @@
 
 При постоянной терапии - согласуйте с врачом.
 
-**Подробные статьи по темам:** [повышенная тревожность](https://thecbd.ru/blog/kbd-dlya-cheloveka/povyshennaya-trevozhnost/), [депрессия: что это и какая бывает](https://thecbd.ru/blog/kbd-dlya-cheloveka/chto-takoe-depressiya/), [хронический стресс](https://thecbd.ru/blog/kbd-dlya-cheloveka/khronicheskiy-stress/), [бессонница](https://thecbd.ru/blog/kbd-dlya-cheloveka/bessonnitsa-simptomy-prichiny-lechenie/), [ПТСР](https://thecbd.ru/blog/kbd-dlya-cheloveka/ptsr/).
+**Подробные статьи по темам:** [повышенная тревожность](https://thecbd.ru/blog/psikhologicheskie-problemy/otkuda-beretsya-chuvstvo-povyshennoy-trevozhnosti/), [депрессия: что это и какая бывает](https://thecbd.ru/blog/psikhologicheskie-problemy/chto-takoe-depressiya/), [хронический стресс](https://thecbd.ru/blog/psikhologicheskie-problemy/khronicheskiy-ili-permanentnyy-stress/), [бессонница](https://thecbd.ru/blog/psikhologicheskie-problemy/bessonnitsa-prichiny-lechenie/), [ПТСР](https://thecbd.ru/blog/psikhologicheskie-problemy/posttravmaticheskoe-stressovoe-rasstroystvo-chto-eto-takoe-simptomy-i-sposoby-lecheniya-ptsr/).
 
 ## Итоги
 

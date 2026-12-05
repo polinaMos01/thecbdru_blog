@@ -51,7 +51,7 @@ CBD - одно из самых быстро растущих направлен�
 
 Расчёт - на [калькуляторе CBD](https://thecbd.ru/calculator/).
 
-Для прикладных статей по отдельным темам: [CBD при эпилепсии - механизм](https://thecbd.ru/blog/kbd-dlya-cheloveka/kak-cbd-rabotaet-pri-epilepsii/), [CBD при тревожности](https://thecbd.ru/blog/kbd-dlya-cheloveka/povyshennaya-trevozhnost/), [CBD при хронической боли](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-pri-khronicheskoy-boli/), [полное руководство по CBD-маслу](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-maslo-polnoe-rukovodstvo/).
+Для прикладных статей по отдельным темам: [CBD при эпилепсии - механизм](https://thecbd.ru/blog/profilaktika-zdorovya/rol-cbd-kbd-v-lechenii-epilepsii-mekhanizmy-deystviya-i-rezultaty-klinicheskikh-issledovaniy/), [CBD при тревожности](https://thecbd.ru/blog/psikhologicheskie-problemy/otkuda-beretsya-chuvstvo-povyshennoy-trevozhnosti/), [CBD при хронической боли](https://thecbd.ru/blog/spravochnik-poleznykh-svoystv-kbd/kbd-dlya-utoleniya-boli-i-protiv-vospalitelnykh-protsessov/), [полное руководство по CBD-маслу](https://thecbd.ru/blog/obzory-i-novosti/cbd-maslo-sostav-svoystva-instruktsiya-i-mery-predostorozhnosti/).
 
 ## Итоги
 

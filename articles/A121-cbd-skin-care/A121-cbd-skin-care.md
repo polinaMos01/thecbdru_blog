@@ -74,7 +74,7 @@
 
 **Подходит при обострениях акне?** Как общая поддержка - да. Для акне - основное лечение у дерматолога.
 
-**Для anti-age?** Как часть комплексной стратегии - обоснованно. См. [отдельную статью](https://thecbd.ru/blog/kbd-dlya-cheloveka/cbd-anti-aging/).
+**Для anti-age?** Как часть комплексной стратегии - обоснованно. См. [отдельную статью](https://thecbd.ru/blog/obzory-i-novosti/sekrety-molodosti-pochemu-stoit-vybrat-cbd-kapsuly-anti-age/).
 
 ## Итоги
 

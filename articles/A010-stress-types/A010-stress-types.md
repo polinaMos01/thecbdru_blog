@@ -59,7 +59,7 @@
 
 ## Три стадии по Селье (краткая карта)
 
-**Тревога** - острая мобилизация. **Сопротивление** - длительная адаптация с накоплением усталости. **Истощение** - ресурсы исчерпаны, развиваются болезни. Подробно - в [отдельной статье про стадии стресса](https://thecbd.ru/blog/kbd-dlya-cheloveka/stadii-stressa/).
+**Тревога** - острая мобилизация. **Сопротивление** - длительная адаптация с накоплением усталости. **Истощение** - ресурсы исчерпаны, развиваются болезни. Подробно - в [отдельной статье про стадии стресса](https://thecbd.ru/blog/psikhologicheskie-problemy/stadii-i-fazy-stressa/).
 
 ## Что помогает в каждом сценарии
 
@@ -111,11 +111,11 @@ CBD-масло работает именно при хроническом ст�
 Если принимаете постоянную терапию - согласуйте с врачом (взаимодействия через CYP450 (система цитохромов печени)).[2] Беременным и кормящим CBD не применяется.
 
 **См. также про стресс:**
-- [Стадии стресса по Селье](https://thecbd.ru/blog/kbd-dlya-cheloveka/stadii-stressa/) - тревога, сопротивление, истощение
-- [Симптомы стресса](https://thecbd.ru/blog/kbd-dlya-cheloveka/simptomy-stressa/) - телесные и психологические признаки
-- [Хронический стресс: короткое руководство](https://thecbd.ru/blog/kbd-dlya-cheloveka/khronicheskiy-stress/)
-- [Как избавиться самостоятельно](https://thecbd.ru/blog/kbd-dlya-cheloveka/kak-izbavitsya-ot-stressa-samostoyatelno/)
-- [Последствия сильного стресса](https://thecbd.ru/blog/kbd-dlya-cheloveka/posledstviya-silnogo-stressa/) - что происходит с телом
+- [Стадии стресса по Селье](https://thecbd.ru/blog/psikhologicheskie-problemy/stadii-i-fazy-stressa/) - тревога, сопротивление, истощение
+- [Симптомы стресса](https://thecbd.ru/blog/psikhologicheskie-problemy/simptomy-povedencheskie-priznaki-i-proyavleniya-stressa/) - телесные и психологические признаки
+- [Хронический стресс: короткое руководство](https://thecbd.ru/blog/psikhologicheskie-problemy/khronicheskiy-ili-permanentnyy-stress/)
+- [Как избавиться самостоятельно](https://thecbd.ru/blog/psikhologicheskie-problemy/kak-borotsya-i-spravlyatsya-so-stressom/)
+- [Последствия сильного стресса](https://thecbd.ru/blog/psikhologicheskie-problemy/posledstviya-silnogo-stressa-chto-budet-esli-postoyanno-nervnichat/) - что происходит с телом
 
 ## Частые вопросы
 
